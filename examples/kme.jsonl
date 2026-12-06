@@ -1,0 +1,7 @@
+{"ts": "2026-11-01T10:00:00Z", "caller": "SAE-BANK-A", "path": "/api/v1/keys/SAE-DC-B/enc_keys?number=2&size=256", "status": 200, "latency_ms": 12, "key_ids": ["k1", "k2"]}
+{"ts": "2026-11-01T10:00:01Z", "caller": "SAE-DC-B", "path": "/api/v1/keys/SAE-BANK-A/dec_keys", "status": 200, "latency_ms": 9, "key_ids": ["k1", "k2"]}
+{"ts": "2026-11-01T10:05:00Z", "caller": "SAE-BANK-A", "path": "/api/v1/keys/SAE-DC-B/enc_keys?number=1&size=256", "status": 200, "latency_ms": 15, "key_ids": ["k3"]}
+{"ts": "2026-11-01T10:06:00Z", "caller": "SAE-BANK-A", "path": "/api/v1/keys/SAE-DC-B/enc_keys?number=4&size=256", "status": 503, "latency_ms": 3}
+{"ts": "2026-11-01T10:07:00Z", "caller": "SAE-GOV-C", "path": "/api/v1/keys/SAE-DC-B/enc_keys", "number": 10, "size": 512, "status": 200, "latency_ms": 40}
+{"ts": "2026-11-01T10:07:02Z", "caller": "SAE-DC-B", "path": "/api/v1/keys/SAE-GOV-C/dec_keys", "number": 10, "size": 512, "status": 200, "latency_ms": 30}
+{"ts": "2026-11-01T10:08:00Z", "caller": "SAE-BANK-A", "path": "/api/v1/keys/SAE-DC-B/status", "status": 200, "latency_ms": 2}

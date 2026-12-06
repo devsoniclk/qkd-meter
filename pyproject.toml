@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qkd-meter"
+version = "0.1.0"
+description = "Metering, SLA and billing for quantum keys as a service: turns ETSI GS QKD 014 key delivery logs into usage, invoices, SLA reports and orphaned-key alerts."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qkd-meter = "qkd_meter.cli:main"
+
+[tool.setuptools]
+packages = ["qkd_meter"]
